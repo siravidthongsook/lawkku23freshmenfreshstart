@@ -1,4 +1,25 @@
+<div align="center">
+
+<img src="web/app/opengraph-image.png" alt="LawKKU Freshmen Fresh-Start 23" width="560">
+
 # LawKKU Fresh Start
+
+**Event registration + QR check-in/out platform for 700+ users**
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)](https://hono.dev)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
+[![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-F5A800?style=flat-square&logo=opentelemetry&logoColor=white)](https://opentelemetry.io)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+| | | | |
+| :-: | :-: | :-: | :-: |
+| **700+ users** | **3 roles** | **20 migrations** | **46 Vitest suites + 5 Playwright specs** |
+| one freshman programme, whole event lifecycle | student · check-in staff · admin | every timestamp `timestamptz` UTC, rendered `Asia/Bangkok` | incl. CSV-injection, audit, QR-token & points coverage |
+
+</div>
 
 Event registration and check-in platform for **LawKKUFreshmenFreshStart23**, a freshman orientation programme at the Faculty of Law, Khon Kaen University.
 
